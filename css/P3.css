@@ -1,0 +1,455 @@
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+ 
+   
+}
+#b-image
+{
+min-height: 100vh;
+width: 100%;
+ background-image:url("../pictures/snowboard.jpg");
+background-position: center;
+background-size: cover;
+background-repeat: no-repeat;
+}
+
+#header
+{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    height: 10vh;
+    padding: 10px;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0%; 
+    background-image: repeating-radial-gradient(rgb(255, 255, 255) 5px ,rgb(119, 246, 252)8px); 
+    z-index: 100;
+}
+    #header a
+    {
+        text-decoration: none;
+    }
+
+.head
+{
+    padding: 10px;
+    margin: 20px;
+    font-size: 20px;
+    font-family: fantasy;
+    font-style:initial;
+    color:rgb(45, 135, 135);
+    border-radius: 15%;
+    text-align: center;
+    
+
+
+}
+#home 
+{
+    
+font-size: 20px;
+border-radius: 50px;
+background-image: repeating-radial-gradient(rgb(255, 255, 255) 1px ,rgb(119, 246, 252)2px); 
+color:rgb(45, 135, 135);
+border:solid 2px rgb(106, 226, 232);
+font-family:fantasy;
+}
+#logo
+{
+    height: 60px;
+    width: 60px;
+   
+    
+}
+#logo img
+{
+height: 100%;
+width: 100%;
+}
+#logo:hover
+{
+   animation:logo 2s cubic-bezier(0.25, 0.25, 0.75, 0.75) 0.2s 1 forwards  ;
+   z-index: 100;
+
+}
+@keyframes logo
+{
+    0%
+    {
+        transform: rotate(0);
+    }
+    40%
+    {
+        transform: rotate(360deg);
+    }
+    60%
+    {
+        transform: translateX(-100% ) translateY(80px) ;
+        
+    }
+    80%
+    {
+        transform:translateX(-100% ) translateY(120px) ;
+
+    }
+    100%{
+        transform:translateX(-200% ) translateY(170px) ;
+    }
+}
+#open-nav{
+    display: none; 
+    position: absolute;
+    top: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: rgba(240, 255, 255, 0.76);
+    border-radius: 8px;
+    z-index: 1000;
+    width: 150px;
+   
+}
+#open-nav a{
+    color: rgb(198, 80, 227);
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.hover:hover
+{
+    background-color: rgba(102, 96, 96, 0.322);
+}
+
+.nav
+{
+display: flex;
+flex-direction: row;
+height: 9vh;
+width: 100%;
+background-image: linear-gradient(rgba(63, 200, 225, 0.9) ,rgba(236, 251, 252, 0.9));
+gap: 50px;
+align-items: center;
+position: sticky;
+top: 10vh;
+text-align: center;
+z-index: 10;
+
+
+}
+.nav h2
+{
+    width: 100%;
+    text-align: end;
+    font-size: 40px;
+    color: rgb(7, 49, 50);
+    
+}
+.two
+{
+        display: flex;
+        flex-direction: row;
+        justify-content: start;
+        gap: 30px;
+        box-sizing: border-box;
+        margin-left: 10px;
+
+}
+.three
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: end;
+    gap: 20px;
+    margin-right: 10px;
+    align-items: center;
+    width: 70%;
+
+}
+.three a{
+    color: rgb(49, 88, 88);
+    font-weight:bold;
+}
+.three a:hover{
+    color: rgb(180, 28, 28);
+    font-weight:bold;
+}
+.shop
+{ min-height: 150vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;       
+margin-bottom: 50px;   
+    
+}
+#cart ,#love
+{
+    height: 30px;
+    width: 30px;
+}
+#cart img ,#love img{
+    height: 100%;
+    width: 100%
+}
+#cart
+{
+    animation: cart 2s infinite alternate;
+
+}
+@keyframes cart {
+   100% {
+        transform: translateX(100%);
+    }
+
+}
+.b
+{
+    height: auto;
+    width: 300px;
+    padding: 20px;
+    background-color: rgba(168, 207, 209,0.7);
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px rgb(56, 49, 49);
+}
+.b img
+{
+    width: 300px; 
+    height: 350px;
+    border-radius: 30px;
+ border: solid 1px white;
+  
+}
+.b img:hover
+{
+    transition: transform 0.2s ease-in-out;
+   transform: scale(1.02);
+   box-shadow: 10px 10px 10px rgb(110, 106, 106);
+
+
+
+}
+.b2
+{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-top: 10px;
+    align-items: center;
+    
+
+}
+.name
+{
+    font-size: 30px;
+
+}
+.cost
+{
+    font-size: 20px;
+    color: brown;
+   
+}
+.button button
+{
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: rgba(23, 168, 181, 0.432);
+}
+#footer
+{
+    
+    background-image: linear-gradient(rgb(255, 255, 255) ,rgb(119, 246, 252));
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: nowrap;
+    padding-bottom: 10px;
+  
+
+}
+.det
+{
+    height:30px;
+    width: 30px;
+}
+.det img{
+    height: 100%;
+    width: 100%;
+
+}
+@media (min-width: 768px) and (max-width: 1024px) 
+{
+    #footer
+    {
+        gap: 13px;
+    }
+    .nav h2
+{
+
+font-size: 30px;
+
+}
+
+#logo
+{
+    height: 60px;
+    width: 60px;
+    
+}
+#logo img
+{
+height: 100%;
+width: 100%;
+}
+
+}
+@media  (max-width: 768px)
+{
+   
+
+.head{
+    
+    display: none;
+}
+#header{
+    gap:0%;
+    justify-content: flex-end;
+    display: flex;
+    padding-left: 0%;
+    z-index: 1000;
+   
+}
+
+#home
+{
+    display: none; 
+}
+#logo
+    {
+        display: block;
+     position: relative;
+ 
+    }
+    #logo:hover    
+    
+    { 
+        #open-nav 
+        {
+            display: block;
+          
+        }
+        
+        
+        
+    }
+    .nav
+    {
+        z-index: 10;
+    }
+
+#footer
+{
+height: auto;
+font-size: 15px;
+gap: 20px;
+
+}
+.nav h2
+{
+font-size: 25px;
+text-align: center;
+}
+.three{
+    flex-wrap: wrap;
+   gap: 5px;
+   height: auto;
+   width: 100%;
+   flex-direction: row;
+   box-sizing: border-box;
+   padding-top: 5px;
+   padding-bottom: 5px;
+}
+.nav
+{
+    height: 15vh;
+    align-items: center;
+   
+}
+#logo:hover
+{
+    animation: none;
+}
+}
+@media (min-width: 320px) and (max-width:480px) 
+{
+
+.b
+{ 
+    width: 260px;
+}
+.b img
+{
+    width: 260px; 
+}
+.three a{
+    color: rgb(49, 88, 88);
+    font-weight:bold;
+    font-size: 12px;
+}
+.nav
+{
+    z-index: 100;
+}
+.three
+{
+    display: flex;
+    flex-direction: row;
+    gap: 2px;
+    justify-content: flex-start;
+}
+.nav h2
+{
+    font-size: 25px;
+}
+
+#cart ,#love
+{
+    height: 20px;
+    width: 20px;
+    
+}
+.nav
+{
+height: 13vh;
+gap: 15px;
+position: sticky;
+top: 10vh;
+
+}
+#cart
+{
+    animation: cart 1s infinite alternate;
+
+}
+@keyframes cart {
+   100% {
+        transform: translateX(30%);
+    }
+}
+#logo:hover
+{
+    animation: none;
+}
+}

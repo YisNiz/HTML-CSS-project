@@ -1,0 +1,356 @@
+
+
+body{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    /*overflow-x: hidden;*/
+}
+a
+{
+    text-decoration: none;
+}
+#header
+{
+    display: flex;
+    flex-direction: row-reverse;
+    width: 100%;
+    height: 10vh;
+    padding: 10px;
+    gap: 50px;
+    align-items: center;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    position: sticky;
+    top: 0%; 
+    background-image: repeating-radial-gradient(rgb(255, 255, 255) 5px ,rgb(119, 246, 252)8px); 
+    z-index: 100;
+}
+    #header a
+    {
+        text-decoration: none;
+    }
+
+.head
+{
+    padding: 10px;
+    margin: 20px;
+    font-size: 20px;
+    font-family: fantasy;
+    font-style:initial;
+    color:rgb(45, 135, 135);
+    border-radius: 15%;
+    text-align: center;
+    
+
+
+}
+#home 
+{
+    
+font-size: 20px;
+border-radius: 50px;
+background-image: repeating-radial-gradient(rgb(255, 255, 255) 1px ,rgb(119, 246, 252)2px); 
+color:rgb(45, 135, 135);
+border:solid 2px rgb(106, 226, 232);
+font-family:fantasy;
+}
+#logo:hover
+{
+   animation:logo 2s cubic-bezier(0.25, 0.25, 0.75, 0.75) 0.2s 1 forwards  ;
+
+}
+@keyframes logo
+{
+    0%
+    {
+        transform: rotate(0);
+    }
+    40%
+    {
+        transform: rotate(360deg);
+    }
+    60%
+    {
+        transform: translateX(-100% ) translateY(80px) ;
+        
+    }
+    80%
+    {
+        transform:translateX(-100% ) translateY(120px) ;
+
+    }
+    100%{
+        transform:translateX(-200% ) translateY(170px) ;
+    }
+}
+#logo
+{
+    height: 60px;
+    width: 60px;
+    
+}
+#logo img
+{
+height: 100%;
+width: 100%;
+}
+#open-nav{
+    display: none; /* מוסתר כברירת מחדל */
+    position: absolute;
+    top: 100%;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    background-color: rgba(240, 255, 255, 0.76);
+    border-radius: 8px;
+    z-index: 1000;
+    width: 150px;
+   
+}
+#open-nav a{
+    color: rgb(198, 80, 227);
+    font-size: 15px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#img
+{
+    width: 100%;
+    height: 100vh;
+background-image: url("../pictures/pexels-pixabay-270739.jpg");
+background-repeat:no-repeat;
+background-size: 100% 100%;
+background-position: center;
+margin-top: 0%;
+display: flex;
+align-items: center;
+justify-content: center;
+font-size: 50px;
+}
+#content
+{
+        background-color: rgb(116, 228, 226,0.7);
+        box-sizing: border-box;
+        min-height: 100%;
+        width: 100%;
+        display: grid;
+        grid-template-columns: 30% 30% 30%;
+        justify-content: space-evenly;
+        margin-top: 10px;
+        margin-bottom: 10px;
+        padding: 20px;
+        border-radius: 20px;
+}
+h1{
+border-radius: 10px;
+box-shadow:  20px  white;}
+.trail
+{
+    
+    text-align: start;
+    box-sizing: border-box;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 5px 5px 5px rgb(131, 189, 215);
+    background-image:linear-gradient(  rgb(155, 236, 236)  ,rgb(229, 252, 255), rgb(141, 207, 215),rgba(60, 207, 226, 0.725)); 
+  height: auto;
+
+}
+.trail:hover
+{
+    transform: scale(1.02); 
+    transition: transform 0.5s ease-in-out;
+}
+
+
+.trail p
+{
+    text-align: end;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+   
+}
+.trail h2
+{
+    text-align: end;
+    color: rgb(5, 5, 14);
+    font-size: 40px;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+ul,ol
+{
+      font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+ 
+}
+table
+{
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 20px;
+    text-align: center;
+    border: none;
+    border-color: rgb(255, 255, 255);
+
+}
+table th,td
+{
+    border-radius: 5px;
+    padding: 5px;
+}
+th
+{
+    font-size: 22px;
+}
+.table
+{
+    display: flex;
+    align-self: center;
+    justify-content: center;
+}
+#b
+{
+    color: blue;
+}
+#r
+{
+    color: crimson;
+}
+
+#footer
+{
+    
+    background-image: linear-gradient(rgb(255, 255, 255) ,rgb(119, 246, 252));
+    height: 10vh;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    flex-wrap: nowrap;
+    padding-bottom: 10px;
+  
+
+}
+.det
+{
+    height:30px;
+    width: 30px;
+}
+.det img{
+    height: 100%;
+    width: 100%;
+
+}
+
+
+@media (min-width: 768px) and (max-width: 1024px) {
+    /* עיצוב מותאם לטאבלט */
+#header
+{
+    width: 100%;
+
+}
+    #img 
+    {
+        width: 100%;
+        height: 65vh;
+        background-size: 100vw 65vh;
+        background-position: center;
+        margin-top: 0%;
+    }
+    #img h1
+    {
+        font-size: 72px;
+    }
+    #content
+{
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%;
+    
+}
+
+    #footer
+    {
+        gap: 13px;
+        width: 100%;
+    }
+    #logo
+{
+    height: 60px;
+    width: 60px;
+    
+}
+#logo img
+{
+height: 100%;
+width: 100%;
+}
+  }
+  @media (max-width: 768px)
+  {/*עיצוב מתאים לאייפון*/
+    .head{
+    
+        display: none;
+    }
+    #header{
+        gap:0%;
+        justify-content: flex-end;
+        display: flex;
+        padding-left: 0%;
+       z-index: 1000;
+    }
+    
+    
+    #home
+    {
+        display: none; 
+    }
+    #logo
+    {
+        display: block;
+     position: relative;
+ 
+    }
+    #logo:hover    
+    
+    { 
+        #open-nav 
+        {
+            display: block;
+            
+        }
+        
+    }
+    
+    #footer
+    {
+    height: auto;
+    font-size: 15px;
+    gap: 20px;
+    padding: 10px;
+    
+    }
+#img
+
+{
+    width: 100%;
+    height: 55vh;
+    font-size: 30px;
+    background-size: 100vw 55vh;
+    text-align: center;
+}
+#content
+{
+    display: flex; 
+    flex-wrap: wrap;
+    gap: 30px;
+    width: 100%
+    
+}
+#logo:hover
+{
+    animation: none;
+}
+
+  }
